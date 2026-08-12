@@ -1,0 +1,50 @@
+.img1{
+
+    width: 100px;
+    height: 110px;
+  
+    margin-left: 30%;
+}
+
+body{    
+    background-color: rgb(69, 69, 255);
+    font-family: 'Noto Sans Display', sans-serif;
+}
+.HyperCenter{
+    display: flex;
+    flex-direction: column;
+
+    position: absolute;
+    right: 800px;
+    top: 25%;
+    gap: 30px;
+}
+input{
+    width: 300px;
+    height: 25px;
+    border-style: 15px;
+    background-color: white;
+
+}
+
+input::placeholder{
+font-family: 'Noto Sans Display', sans-serif;
+
+}
+
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 95px;
+    
+    width: 100px;
+    height: 25px;
+    border-style: 15px;
+
+    background-color: white;
+}
+
+a{
+    color:black
+}
